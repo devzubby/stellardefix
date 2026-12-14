@@ -21,9 +21,9 @@
     "example:register": "node --loader ts-node/esm examples/register.ts"
   },
   "dependencies": {
-    "@stellar/stellar-sdk": "^16.0.1",
+    "@stellar/stellar-sdk": "^17.5.0",
     "buffer": "6.0.3",
-    "snarkjs": "^0.7.5"
+    "snarkjs": "^0.8.0"
   },
   "devDependencies": {
     "@types/node": "^26.1.1",
